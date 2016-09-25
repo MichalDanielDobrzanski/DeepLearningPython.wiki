@@ -2,6 +2,8 @@
 
 The tutorial is here. However, it was not useful for my case: http://deeplearning.net/software/theano/install_ubuntu.html#install-ubuntu
 
+The following instructions below did the job:
+
 1) **install theano**:
 `sudo python3.5 -m pip install Theano`
 
