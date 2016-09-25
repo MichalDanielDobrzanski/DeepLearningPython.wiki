@@ -1,4 +1,4 @@
-### How to get Theano running in Ubuntu 16.04 with CUDA 7.5.
+I am running in Ubuntu 16.04 with CUDA 7.5.
 
 ***
 
