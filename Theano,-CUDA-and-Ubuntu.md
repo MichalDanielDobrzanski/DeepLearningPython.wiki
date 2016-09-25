@@ -1,8 +1,12 @@
 ### How to get Theano running in Ubuntu 16.04 with CUDA 7.5.
 
+***
+
 The tutorial is here. However, it was not useful for my case: http://deeplearning.net/software/theano/install_ubuntu.html#install-ubuntu
 
-The following instructions below did the job:
+***
+
+_The following instructions below did the job:_
 
 1) **install theano**:
 `sudo python3.5 -m pip install Theano`
@@ -19,7 +23,7 @@ You may also want to grab the proper NVidia driver, choose it form there:
 System Settings > Software & Updates > Additional Drivers.
 
 3) **This should work, run it with**:
-THEANO_FLAGS=mode=FAST_RUN,device=gpu,floatX=float32 python3.5 test.py
+`THEANO_FLAGS=mode=FAST_RUN,device=gpu,floatX=float32 python3.5 test.py`
 http://deeplearning.net/software/theano/tutorial/using_gpu.html
 
 4) **Optionally, you can add cuDNN support from**:
